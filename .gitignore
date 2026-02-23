@@ -1,0 +1,41 @@
+# Laravel
+/vendor/
+/node_modules/
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Build
+/public/build
+/public/hot
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.phpunit.cache
+
+# Docker runtime
+docker-data/
+*.log
+
+# SQLite dev (не нужен в git)
+database/*.sqlite
+
+# Claude / AI artifacts
+.claude/
+claude.md
+prompt.txt
+*.claude
